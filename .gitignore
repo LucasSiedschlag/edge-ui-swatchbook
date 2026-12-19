@@ -7,3 +7,6 @@ dist
 !.env.example
 playwright-report
 test-results
+.claude/worktrees/
+.playwright-mcp/
+packages/parity/playwright.local.config.ts
